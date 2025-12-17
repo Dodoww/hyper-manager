@@ -178,13 +178,13 @@ class HyperManager {
             const command = this.getServerCommand(server)
             switch (server.launch) {
                 case 'new-tab':
-                    window.rpc.emit('termgroup add req')
+                    window.rpc.emit('termgroup add req', {})
                     break
                 case 'split-horizontally':
-                    window.rpc.emit('split request horizontal')
+                    window.rpc.emit('split request horizontal', {})
                     break
                 case 'split-vertically':
-                    window.rpc.emit('split request vertical')
+                    window.rpc.emit('split request vertical', {})
                     break
             }
             // Launch server command
